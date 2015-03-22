@@ -21,8 +21,8 @@ Added two module settings to allow HTML wrapping around the form.
 
 The module uses a fluid row of three columns, so that in large windows it looks like this:
 
-![three columns when expanded](/attachments/download/170 "three columns when expanded")
+![](https://raw.githubusercontent.com/RefreshCache/arena-cccev-web-collection/downloads/misc/NewAccount_3col.png)
 
 But also looks good on smaller devices or in small windows:
 
-![otherwise, collapses to a single column](/attachments/download/171 "otherwise, collapses to a single column")
+![](https://raw.githubusercontent.com/RefreshCache/arena-cccev-web-collection/downloads/misc/NewAccount_1col.png)
