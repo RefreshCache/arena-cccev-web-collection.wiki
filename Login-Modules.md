@@ -4,7 +4,7 @@ The following diagram depicts how our three custom login modules currently work 
 
 `Note the use of two folders for our custom modules: web and web2 `
 
-![](/attachments/download/165)
+![](https://raw.githubusercontent.com/RefreshCache/arena-cccev-web-collection/downloads/misc/Cccev2012CustomLoginModulesDiagram.png)
 
 ## SimpleLoginLogout.ascx[&para;](#SimpleLoginLogoutascx)
 
